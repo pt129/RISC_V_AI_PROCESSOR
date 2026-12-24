@@ -66,7 +66,7 @@ module instr_mem (
     initial begin
 
         $readmemh(
-            "C:/fpga/riscv_lab8/program.mem",
+            "program.mem",
             rom
         );
 

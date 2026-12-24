@@ -218,7 +218,7 @@ module bus (
 
             end
             
-            // NEW LAB 9D PERIPHERAL
+            // Cycle counter
             else if (counter_sel) begin
     
                 read_data    = counter_data;

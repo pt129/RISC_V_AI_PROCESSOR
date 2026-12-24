@@ -90,7 +90,7 @@ module cpu (
     logic access_fault;
 
     // =====================================
-    // NEW LAB 9B SIGNALS
+    // Peripheral bus signals
     // =====================================
 
     logic rom_sel;
@@ -116,7 +116,7 @@ module cpu (
 
     // =====================================
     // 2. Dual-read instruction memory
-    // UPDATED FOR LAB 9B
+    // Peripheral bus interface
     // =====================================
 
     instr_mem imem_inst (
@@ -261,7 +261,7 @@ module cpu (
 
     // =====================================
     // 10. ROM address selection
-    // NEW FOR LAB 9B
+    // Peripheral connection
     // =====================================
 
     assign rom_sel =
@@ -299,7 +299,7 @@ module cpu (
 
     // =====================================
     // 12. Memory multiplexer
-    // NEW FOR LAB 9B
+    // Peripheral connection
     // =====================================
 
     assign mem_data =

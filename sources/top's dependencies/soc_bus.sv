@@ -1,5 +1,5 @@
 `timescale 1ns/1ps
-// Optional Lab 13B adapter. Existing bus.sv remains unmodified.
+// Route matrix and legacy bus transactions separately.
 module soc_bus (
     input logic clk, reset, mem_read, mem_write,
     input logic [31:0] addr, write_data,
