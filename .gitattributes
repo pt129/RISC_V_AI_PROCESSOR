@@ -1,0 +1,7 @@
+* text=auto
+*.bit binary
+*.bin binary
+*.mem -text
+*.py text eol=lf
+Makefile text eol=lf
+*.tcl text eol=lf
